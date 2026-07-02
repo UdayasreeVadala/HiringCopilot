@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+pydantic
+streamlit
+pandas
+plotly
+spacy
+sentence-transformers
+faiss-cpu
+networkx
+pypdf
+pdfplumber
+python-multipart
+reportlab
